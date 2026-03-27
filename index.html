@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>RebuildMe AI - Your Personal Comeback Coach</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="background-orb orb-one"></div>
+    <div class="background-orb orb-two"></div>
+    <main class="page">
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">Your Personal Comeback Coach</p>
+          <h1>RebuildMe AI</h1>
+          <p class="hero-text">
+            Share where you are, where you want to go, and what is getting in the
+            way. RebuildMe AI turns it into a focused comeback plan, a realistic
+            routine, and the encouragement to keep moving.
+          </p>
+        </div>
+
+        <aside class="hero-panel">
+          <p class="hero-panel-label">What you get</p>
+          <div class="hero-panel-item">
+            <strong>Clear next steps</strong>
+            <span>A practical plan built from your real situation.</span>
+          </div>
+          <div class="hero-panel-item">
+            <strong>Daily structure</strong>
+            <span>A routine that feels steady, simple, and doable.</span>
+          </div>
+          <div class="hero-panel-item">
+            <strong>Fresh motivation</strong>
+            <span>Supportive coaching to help you reset and take action.</span>
+          </div>
+        </aside>
+      </section>
+
+      <section class="app-card">
+        <form id="comeback-form" class="form">
+          <div class="form-intro">
+            <div>
+              <p class="section-tag">Guided intake</p>
+              <h2>Build your personalized reset</h2>
+            </div>
+            <p>
+              Fill in the three prompts below. The more honest and specific you
+              are, the better your plan will feel.
+            </p>
+          </div>
+
+          <div class="field-card">
+            <label for="situation">Current situation</label>
+            <textarea
+              id="situation"
+              name="situation"
+              placeholder="Example: I feel stuck, low on confidence, and overwhelmed by everything I need to fix."
+              required
+            ></textarea>
+          </div>
+
+          <div class="field-card">
+            <label for="goals">Goals</label>
+            <textarea
+              id="goals"
+              name="goals"
+              placeholder="Example: Build discipline, improve my health, get a better job, and feel proud of myself again."
+              required
+            ></textarea>
+          </div>
+
+          <div class="field-card">
+            <label for="challenges">Biggest challenges</label>
+            <textarea
+              id="challenges"
+              name="challenges"
+              placeholder="Example: Procrastination, stress, limited money, and not knowing where to begin."
+              required
+            ></textarea>
+          </div>
+
+          <div class="button-row">
+            <button id="submit-button" type="submit">
+              Create My Comeback Plan
+            </button>
+            <button id="reset-button" type="button" class="secondary-button">
+              Daily Reset
+            </button>
+          </div>
+        </form>
+
+        <div id="status-message" class="status-message" aria-live="polite"></div>
+
+        <section id="results" class="results hidden">
+          <article class="result-card result-card-featured">
+            <h2>Your Comeback Plan</h2>
+            <div id="plan-output" class="output-list"></div>
+          </article>
+
+          <article class="result-card">
+            <h2>Daily Routine</h2>
+            <div id="routine-output" class="output-list"></div>
+          </article>
+
+          <article class="result-card">
+            <h2>Motivation</h2>
+            <div id="motivation-output" class="output-text"></div>
+          </article>
+        </section>
+
+        <section id="daily-reset-results" class="results hidden daily-reset-results">
+          <article class="result-card result-card-featured">
+            <h2>Daily Reset Plan</h2>
+            <div id="daily-reset-plan-output" class="output-list"></div>
+          </article>
+
+          <article class="result-card">
+            <h2>Fresh Motivation</h2>
+            <div id="daily-reset-motivation-output" class="output-text"></div>
+          </article>
+        </section>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
